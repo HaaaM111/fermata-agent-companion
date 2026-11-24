@@ -1,0 +1,22 @@
+{
+  "name": "fermata-agent-companion",
+  "version": "1.2.0",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "hooks:preview": "node src/install-hooks.mjs",
+    "test": "node --test tests/*.test.mjs && node --test adapters/dsh/test/*.test.mjs",
+    "idle": "node src/emit.mjs idle",
+    "hooks:install": "node src/install-hooks.mjs",
+    "hooks:uninstall": "node src/install-hooks.mjs --uninstall",
+    "check": "node --test tests/*.test.mjs",
+    "test:dsh": "node --test adapters/dsh/test/*.test.mjs",
+    "dsh:pack": "npm pack ./adapters/dsh"
+  },
+  "license": "MIT",
+  "description": "Local hand-drawn Agent companion with Qoder CN and DeepSeek Harness native adapters"
+}

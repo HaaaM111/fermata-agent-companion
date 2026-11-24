@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-label="Fermata Creation, restored two-sail paper boat, hand-drawn strokes">
+<g id="paper-sails" stroke="#302923" stroke-linecap="round" stroke-linejoin="round">
+  <!-- The two approved sail shapes are retained from Website 2. -->
+  <path id="sail-one" d="M142 247 L205 169 Q215 165 227 181 L265 249Z" fill="#FFFCF7" stroke-width="3.9"/>
+  <path id="sail-two" d="M220 245 L282 182 L335 243Z" fill="#F2E8DB" stroke-width="3.8"/>
+</g>
+<g id="paper-hull" stroke="#302923" stroke-linecap="round" stroke-linejoin="round">
+  <path id="hull" d="M112 248 C192 263 275 256 349 241 L318 299 Q277 322 199 313 Q150 305 112 248Z" fill="#FFFCF7" stroke-width="4.3"/>
+  <path id="folded-rim" d="M112 248 Q219 272 349 241 L337 259 Q235 287 135 268Z" fill="#E9D8C7" stroke-width="3.4"/>
+  <path id="hull-crease" d="M149 282 Q213 307 306 289" fill="none" stroke-width="3"/>
+</g>
+<g id="water" fill="none" stroke="#302923" stroke-linecap="round" stroke-linejoin="round">
+  <path id="waterline" d="M104 342 Q141 332 172 342 Q213 354 254 338 Q291 328 329 342 Q352 351 385 337" stroke-width="4.5"/>
+  <path id="water-echo" d="M171 365 Q197 359 220 365" stroke-width="2.4"/>
+</g>
+</svg>

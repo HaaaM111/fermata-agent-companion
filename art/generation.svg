@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-label="Generation: four unmatching leaves unfold along a softly wandering sprout">
+<title>Generation — A Line Learns To Grow</title>
+<g stroke-linecap="round" stroke-linejoin="round" stroke="#302923">
+ <path id="stem" d="M228 333 C223 302 233 274 244 246 C259 210 252 193 259 171 C271 138 269 119 264 93" fill="none" stroke-width="4.15"/>
+ <path id="ground" d="M174 336 Q205 327 230 336 Q262 345 292 331" fill="none" stroke-width="2.8"/>
+ <path id="branch-left" d="M244 247 C224 238 209 223 192 206" fill="none" stroke-width="3.05"/>
+ <path id="branch-right" d="M256 192 C280 178 291 160 304 151" fill="none" stroke-width="2.85"/>
+ <path id="branch-upper" d="M265 152 Q248 135 233 118" fill="none" stroke-width="2.8"/>
+ <path id="leaf-left" d="M194 209 C166 211 157 195 161 181 Q178 172 195 183 Q212 193 205 210Z" fill="#FFFCF7" stroke-width="3.15"/>
+ <path id="leaf-right" d="M300 156 Q307 121 334 121 Q346 134 329 155 Q318 166 302 167Z" fill="#F2E8DB" stroke-width="3.05"/>
+ <path id="leaf-upper" d="M235 119 Q212 112 218 92 Q238 85 252 114 Q250 121 244 124Z" fill="#FFFCF7" stroke-width="2.75"/>
+ <path id="leaf-tip" d="M264 99 C254 84 255 68 268 60 Q283 77 274 94 Q270 102 264 99Z" fill="#DFBFA9" fill-opacity=".64" stroke-width="2.55"/>
+ <path id="leaf-vein" d="M307 159 Q319 143 334 128" fill="none" stroke-width="1.45" stroke-opacity=".26"/>
+</g></svg>

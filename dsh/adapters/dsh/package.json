@@ -1,0 +1,14 @@
+{
+  "name": "fermata-dsh-plugin",
+  "version": "1.2.0",
+  "description": "Native DeepSeek Harness Cordis adapter for the local Fermata hand-drawn Agent companion",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": "./src/index.mjs",
+  "files": ["src/", "cordis.patch.yml", "README.md", "LICENSE"],
+  "engines": {"node": ">=20"},
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}},
+  "scripts": {"test": "node --test test/*.test.mjs"},
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "cordis", "agent", "companion", "fermata"]
+}

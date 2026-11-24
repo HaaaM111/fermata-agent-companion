@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.runtime/
+.fermata-agent/
+connection.json
+.qoder/settings.local.json
+.qoder/settings.local.json.bak*
+*.tgz
+.DSH_HOME/

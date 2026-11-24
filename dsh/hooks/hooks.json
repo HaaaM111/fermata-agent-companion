@@ -1,0 +1,122 @@
+{
+  "description": "Passive, local-only Fermata visual status notifier. No prompts or tool input sent.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "Fermata ambient status",
+            "command": "node \"${QODER_PLUGIN_ROOT}/src/hook.mjs\"",
+            "timeout": 3,
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

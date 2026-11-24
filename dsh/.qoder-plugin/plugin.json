@@ -1,0 +1,19 @@
+{
+  "name": "fermata-agent-companion",
+  "version": "1.1.0",
+  "displayName": "Fermata \u2014 Agent Companion",
+  "description": "Private, local-only hand-drawn visual companion driven by real Qoder CN lifecycle hooks.",
+  "author": {
+    "name": "Soft Interval Studio"
+  },
+  "license": "MIT",
+  "hooks": "./hooks/hooks.json",
+  "keywords": [
+    "ambient",
+    "visual",
+    "local-first",
+    "qoder",
+    "hooks",
+    "art"
+  ]
+}

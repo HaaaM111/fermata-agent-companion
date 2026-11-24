@@ -1,0 +1,14 @@
+.runtime/
+node_modules/
+.DS_Store
+*.log
+.env
+
+# Never commit user-local Qoder permissions or tokens.
+.qoder/settings.local.json
+.qoder/settings.local.json.bak*
+connection.json
+.fermata-agent/
+
+*.tgz
+.DSH_HOME/

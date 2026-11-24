@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-label="Fermata Wind Messenger — asymmetrical folded paper kite with a continuous ink tether">
+<title>Wind Messenger · Tool Calling</title>
+<g id="kite-figure"><g id="kite-local" transform="translate(-104 -69) scale(1.4)" stroke="#302923" stroke-linejoin="round" stroke-linecap="round">
+<path id="kite-contour" d="M253 107 Q263 101 273 117 Q284 132 307 145 Q325 160 330 181 Q337 196 326 204 Q308 218 289 225 L253 240 Q243 241 238 232 Q219 212 202 188 Q185 164 199 154 Q220 140 238 119 Q247 111 253 107Z" fill="#FFFCF7" stroke-width="3.15"/>
+<path id="kite-fold-paper" d="M255 116 Q265 147 265 185 Q262 219 254 238 Q296 218 327 199 Q296 180 265 180 Q262 148 255 116Z" fill="#F2E8DB" stroke="none"/>
+<path id="kite-clay-corner" d="M264 182 Q294 176 328 197 Q300 220 256 237 Q265 204 264 182Z" fill="#DFBFA9" stroke="none" opacity=".57"/>
+<path id="kite-spine" d="M253 116 C270 155 268 190 252 235" fill="none" stroke-width="2.15"/>
+<path id="kite-seam" d="M197 166 Q240 167 268 176 Q302 181 327 197" fill="none" stroke-width="2.3"/>
+<path id="kite-crease" d="M246 125 Q234 142 222 149" fill="none" stroke-width="1.75" stroke-opacity=".4"/>
+</g></g>
+<path id="tether" d="M250.2 267 C225 286 214 305 185 297 C155 286 151 333 121 326 C95 320 79 341 45 326" fill="none" stroke="#302923" stroke-width="3.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

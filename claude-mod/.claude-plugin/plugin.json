@@ -1,0 +1,6 @@
+{
+  "name": "fermata-companion",
+  "version": "0.3.0",
+  "description": "A hand-drawn companion row that appears above the prompt while Claude works",
+  "types": "./types/index.d.ts"
+}
